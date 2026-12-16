@@ -97,8 +97,11 @@ I enjoy experimenting with different technologies, solving engineering problems,
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://saathvikns.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+  <img src="https://saathvikns.vercel.app/favicon.ico"
+       width="20"
+       alt="Website Logo" />
+  Portfolio
+</a>
 </p>
 
 ---
