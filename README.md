@@ -80,15 +80,6 @@ I enjoy experimenting with different technologies, solving engineering problems,
 
 ---
 
-## 🎓 Education
-
-| Qualification | Institution | Year |
-|---|---|---|
-| Master of Computer Applications (MCA) | Ramaiah Institute of Technology | 2023–2025 |
-| Bachelor of Computer Applications (BCA) | Seshadripuram First Grade College | 2022-2023 |
-
----
-
 ## 🎯 Areas of Interest
 
 - Backend Engineering & Distributed Systems
