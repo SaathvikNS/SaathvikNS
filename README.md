@@ -107,13 +107,25 @@ I enjoy experimenting with different technologies, solving engineering problems,
   <img height="180em" src="https://streak-stats.demolab.com?user=SaathvikNS&theme=tokyonight&hide_border=true" alt="GitHub Streak Statistics" />
 </p>
 
+<div align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=SaathvikNS">
+    <picture>
+      <source
+        srcset="https://github-stats-extended.vercel.app/api?username=SaathvikNS&theme=tokyonight&show_icons=true&include_all_commits=true&hide_border=true"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img src="https://github-stats-extended.vercel.app/api?username=SaathvikNS&theme=tokyonight&show_icons=true&include_all_commits=true&hide_border=true" />
+    </picture>
+  </a>
+</div>
+
 ---
 
 ## 🤝 Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAC5UlEQVR4nO3aS6hWVRTA8ZOaXvMBRVZgUOhARFCMpIGXHCiEaBlo4CNBHAjWpEkDc242ERQfExGb9oBSNKlAKDPEfIsX8jGIEA3KK0JeuulPNu6ggXj29519zncQ//BN1zp/zj57r7X2VxSPeUTB81iCj/EdzuA33MI/uIYBHME2rMRLRRvAaLwTH/yu7vgF6zCuVxKrcV0+whtb0aTAi/hGfRzCpLolZuGq+rmAyXVJTImvvymu4NncEk/iuOb5IrfIBx0kP4sP0R/WOsbE3wtYgM34vYN4K3NJjEncncJ5sToxZh82Yjgh7plcIssSkoUH6u8i9uJ4WJbRn0NkT0KibRXihzdTxvYcIqcTEr1aIX5fwtI9kUNkMEFkfMUcO0viD+YQGW5A5HXcfEj8H3KI/JEgsqBoO+6X42WE0nxU0WaUr9//+BpPF20F86VzLZ7q9Vav3YAn8JPOuIOj+AivYGTRBjAbQ7onlC+HsQlv4bleyizFv/IQ2uJz2Io3Qz3XC5lB+fkTu8IybFJmalwmdXAXX2Fmk0JvxPOjDobjRjGiSaFp8SMOaz43Bxr/fqJU6AJXYQdOJtZpZXzZ8+07DN0wDxtwEH93KfNe0SbwVOwKd3W4+/3V2vIHE+OcOHX5rS3aDBYl9u37iraDTxJEfi3aDqYniNyqkuDHhwS+jeUZZ2dlDFVJcKMk+NFMIpMTRK5XSXAsoTaalUFkTYLIkSoJtiQk+LlKGYGx8UqujC1VROZKY383I6E45f8sMcf8qm3uqcREl/F2asUaSvUOWuhLlSthLNQZF+O5EA66lzEhPES8Ygj9+3p83+Hl6buVJP4n86necSisjFwiY7uYpOTgYvZBRaxc9zUoMVDbHwpCgxOvzlKKvCp8jmdqkXhAbfRtDQLnw3iodoEHCM2Ib6jKtfXteJaEi9I8H3UFoVGYE7fW3fG0H4iCQ7HFvRr/CBBGqXvxPl4LN1Y9ffjHFPVwD8PL68hiVa9dAAAAAElFTkSuQmCC&logoColor=white)](https://saathvikns.vercel.app) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAABRklEQVR4nO2ZXU4CMRCA+y5cAfUG8KJGfIP1gGpEr4IeZlEvIDEhJJt8ZpKaYLMuS4HuNM6X7FMnnfm27f60zhmGYagGOAOegXeg4vhUPteT5N63+FtgSXcsgSK2+POOi//hEziNEZBpo4VZjIDMQy0sYgRSLNi2VDECqnAHFiiBCXACTGWIcxOYBLFFbgK9ILafm8A09xEofdE9/7bObg0kx5nAb66D2PGWthVwB1z4R69cl8A9sCa1QFP8H22jhjxD4EO1QItco20joVpAAB7UCsj3PPAKfAEvwKAm5kqzgBS/ybwmpq9ZIJzf60PkTCmwUx91NFdrAs4EBBPYxAQ0CwDjIPamZVvbPo4ukBz3Hze23tBDGSMg+/NaeIw92NCyvT7YWcBLFL6DLosvoooPfkZmfu8n1RHTQqZN9J03DMNwqfgG7RVQHu5PKHYAAAAASUVORK5CYII=&logoColor=white)](https://www.linkedin.com/in/saathvikn-sharma)
-[![Mail](https://img.shields.io/badge/Mail-white?style=for-the-badge&logo=Gmail)](https://mail.google.com/mail/?view=cm&to=saanasha02@gmail.com)
+[![Mail](https://img.shields.io/badge/Mail-dcdbd7?style=for-the-badge&logo=Gmail)](https://mail.google.com/mail/?view=cm&to=saanasha02@gmail.com)
 
 ---
 
