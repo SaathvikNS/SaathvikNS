@@ -12,8 +12,6 @@ I enjoy experimenting with different technologies, solving engineering problems,
 - 🌱 Always exploring new tools, frameworks, and engineering concepts.
 - 🌐 Portfolio: [saathvikns.vercel.app](https://saathvikns.vercel.app)
 
----
-
 ## 🧰 Tech Stack
 
 **Languages**
@@ -65,8 +63,6 @@ I enjoy experimenting with different technologies, solving engineering problems,
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEZElEQVR4nO2Ya4iWRRTHX11NzSwz00gtay1z7eYN8YNCuh8s1FaTtDUVQQ2DcskgMRDTD1IU3tbKtQhTiNYPXbTABBUqKVGQynTDe6JhaWV2b/cXZ/0/cpyd531dEV3q+cPL+8w5M2fOzJw5l8nlMmTIkCFDhv8agB7AI0AFMBMYB3SJ9LsKuBYoSpHTQvw2eeZqpz7NA3pnoBx4Rj/T4eZCik8FthNHLbDKlHb9j4n3eYq8beL/Bdwe4Y9z8ke6Rb+kMTF8GN0Q4GrX6W9gH/ApUAP843hvuTHVjt4tkHdDMPHMyJzVbr4Ooq10Y04AG4H3tbHWzzAgtoDWwFpgoh1pwLsJ+EaD64Bi0Se5ySYGY8YGC6gO+M2A4+JtFq1Y8g3rgVbBmOuAycA1ucYiUHayaB3d6bwe9F8k+lb9Hw34dzl5FaKNdrTyRitZYAF9nPDZjv6xaPtS7P8h4E99Fzu+OYcEt4o2yJ+Y3YcLVbYNcC8wELgDuBLo7oTPdX3NQySo9xJAW9mrXfz27hQmuXHvivaFo9kF3u3kfQ08GfOAaYrfaJfU7VgCM5O9KQsoiZjWULV3qv282ivULgJOirYgYlpHg/nrtAlm/1ekKd8NOOIGHQI+ktsyc/g1tgCNTRb3htpz1a5Ue4Tau9Tu52QNiOjSAZgTbFqCz+wyxxbwpuv0bBicdDppC1gs+gG1N6g93ilUq500T/K0+EfMGxWwirvtlIDv3PwrYx3N5zbwFileI1zAMMczV/izvs/artm6aCOBD/T9cj7lgzls4d9q3PFcxCfX+mOOCHjKKVkZ8FoCP4m3RP/7gz7LRbcoe0rfw893AcHF/z3GPCCmhfCSgFfqFDRsiYx/W7zf9L8q4Ftuhbu8dkphoOoPlFlQjci/zY39JLaAeU7BH4Eq4FXLc0T7UukFsuWewfhHORfTAn7XfJHZADwn3ik5jyrdr/eAP5xHLM2FMPfkjijEO4q6D0r5nUCnYLxllL+ov5njLZE5djmZYyL8vm6TYvjeAmMD5QMh5sPnA8ss4gL3BHwLcC3zuGJzkT1S+J1ljgPTvA9n7uMgRWpLR1brf7wF1LzKZ8gQh+5nf1Vo05WqD673VqqKzlZZTQlAF8ufAhfuUWOdKlUazki7nJcLnIkt5gFfkYudJ7d6UAs4nXR8Qunvfn23zTVhAA9oATs8sdSlsT8ALwC9moj9l+k06nMwYEKsCkwSpiQlSLBVPrn7JVS6mWLBcpdkngYeFn+paKPSBIxOycUtAr+oiNzxIivdC3hcDwtJsZ9gkys7mwOHZe4tCh3dLIXvGOokZB2wEJgC3A/cCVzvH6tUonYyJRSpR6gmqLLEMKKwLynLAr3u87XG+eyMTf4YsIdLhy3y9Q1e/IDXksqvsUdsRzdEbtdXRxcLNcrBSgroUX7BrxVOSJESsllKdcMivBDMZX8FrLG02z+3XDbokbaPHMBUPYckD7MVuiPDgd6xgiVDhgwZMmT4X+JfPPGZ/a7EkdAAAAAASUVORK5CYII=&logoColor=white)
 
----
-
 ## 💼 Experience
 
 **Assistant Professor – Computer Science**
@@ -78,7 +74,12 @@ I enjoy experimenting with different technologies, solving engineering problems,
 - Explored NLP-based automation for doctor-patient documentation.
 - Contributed to backend integrations and product benchmarking.
 
----
+## 🎓 Education
+
+| Qualification | Institution | Year |
+|---|---|---|
+| Master of Computer Applications (MCA) | Ramaiah Institute of Technology | 2023–2025 |
+| Bachelor of Computer Applications (BCA) | Seshadripuram First Grade College | 2022-2023 |
 
 ## 🎯 Areas of Interest
 
@@ -88,8 +89,6 @@ I enjoy experimenting with different technologies, solving engineering problems,
 - Artificial Intelligence & Machine Learning
 - Open Source Software
 - Developer Tools & Productivity Applications
-
----
 
 ## 📊 GitHub Statistics
 
@@ -110,13 +109,11 @@ I enjoy experimenting with different technologies, solving engineering problems,
   </a>
 </div>
 
----
-
 ## 🤝 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAC5UlEQVR4nO3aS6hWVRTA8ZOaXvMBRVZgUOhARFCMpIGXHCiEaBlo4CNBHAjWpEkDc242ERQfExGb9oBSNKlAKDPEfIsX8jGIEA3KK0JeuulPNu6ggXj29519zncQ//BN1zp/zj57r7X2VxSPeUTB81iCj/EdzuA33MI/uIYBHME2rMRLRRvAaLwTH/yu7vgF6zCuVxKrcV0+whtb0aTAi/hGfRzCpLolZuGq+rmAyXVJTImvvymu4NncEk/iuOb5IrfIBx0kP4sP0R/WOsbE3wtYgM34vYN4K3NJjEncncJ5sToxZh82Yjgh7plcIssSkoUH6u8i9uJ4WJbRn0NkT0KibRXihzdTxvYcIqcTEr1aIX5fwtI9kUNkMEFkfMUcO0viD+YQGW5A5HXcfEj8H3KI/JEgsqBoO+6X42WE0nxU0WaUr9//+BpPF20F86VzLZ7q9Vav3YAn8JPOuIOj+AivYGTRBjAbQ7onlC+HsQlv4bleyizFv/IQ2uJz2Io3Qz3XC5lB+fkTu8IybFJmalwmdXAXX2Fmk0JvxPOjDobjRjGiSaFp8SMOaz43Bxr/fqJU6AJXYQdOJtZpZXzZ8+07DN0wDxtwEH93KfNe0SbwVOwKd3W4+/3V2vIHE+OcOHX5rS3aDBYl9u37iraDTxJEfi3aDqYniNyqkuDHhwS+jeUZZ2dlDFVJcKMk+NFMIpMTRK5XSXAsoTaalUFkTYLIkSoJtiQk+LlKGYGx8UqujC1VROZKY383I6E45f8sMcf8qm3uqcREl/F2asUaSvUOWuhLlSthLNQZF+O5EA66lzEhPES8Ygj9+3p83+Hl6buVJP4n86necSisjFwiY7uYpOTgYvZBRaxc9zUoMVDbHwpCgxOvzlKKvCp8jmdqkXhAbfRtDQLnw3iodoEHCM2Ib6jKtfXteJaEi9I8H3UFoVGYE7fW3fG0H4iCQ7HFvRr/CBBGqXvxPl4LN1Y9ffjHFPVwD8PL68hiVa9dAAAAAElFTkSuQmCC&logoColor=white)](https://saathvikns.vercel.app) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAABRklEQVR4nO2ZXU4CMRCA+y5cAfUG8KJGfIP1gGpEr4IeZlEvIDEhJJt8ZpKaYLMuS4HuNM6X7FMnnfm27f60zhmGYagGOAOegXeg4vhUPteT5N63+FtgSXcsgSK2+POOi//hEziNEZBpo4VZjIDMQy0sYgRSLNi2VDECqnAHFiiBCXACTGWIcxOYBLFFbgK9ILafm8A09xEofdE9/7bObg0kx5nAb66D2PGWthVwB1z4R69cl8A9sCa1QFP8H22jhjxD4EO1QItco20joVpAAB7UCsj3PPAKfAEvwKAm5kqzgBS/ybwmpq9ZIJzf60PkTCmwUx91NFdrAs4EBBPYxAQ0CwDjIPamZVvbPo4ukBz3Hze23tBDGSMg+/NaeIw92NCyvT7YWcBLFL6DLosvoooPfkZmfu8n1RHTQqZN9J03DMNwqfgG7RVQHu5PKHYAAAAASUVORK5CYII=&logoColor=white)](https://www.linkedin.com/in/saathvikn-sharma)
-[![Mail](https://img.shields.io/badge/Mail-dcdbd7?style=for-the-badge&logo=Gmail)](https://mail.google.com/mail/?view=cm&to=saanasha02@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAC5UlEQVR4nO3aS6hWVRTA8ZOaXvMBRVZgUOhARFCMpIGXHCiEaBlo4CNBHAjWpEkDc242ERQfExGb9oBSNKlAKDPEfIsX8jGIEA3KK0JeuulPNu6ggXj29519zncQ//BN1zp/zj57r7X2VxSPeUTB81iCj/EdzuA33MI/uIYBHME2rMRLRRvAaLwTH/yu7vgF6zCuVxKrcV0+whtb0aTAi/hGfRzCpLolZuGq+rmAyXVJTImvvymu4NncEk/iuOb5IrfIBx0kP4sP0R/WOsbE3wtYgM34vYN4K3NJjEncncJ5sToxZh82Yjgh7plcIssSkoUH6u8i9uJ4WJbRn0NkT0KibRXihzdTxvYcIqcTEr1aIX5fwtI9kUNkMEFkfMUcO0viD+YQGW5A5HXcfEj8H3KI/JEgsqBoO+6X42WE0nxU0WaUr9//+BpPF20F86VzLZ7q9Vav3YAn8JPOuIOj+AivYGTRBjAbQ7onlC+HsQlv4bleyizFv/IQ2uJz2Io3Qz3XC5lB+fkTu8IybFJmalwmdXAXX2Fmk0JvxPOjDobjRjGiSaFp8SMOaz43Bxr/fqJU6AJXYQdOJtZpZXzZ8+07DN0wDxtwEH93KfNe0SbwVOwKd3W4+/3V2vIHE+OcOHX5rS3aDBYl9u37iraDTxJEfi3aDqYniNyqkuDHhwS+jeUZZ2dlDFVJcKMk+NFMIpMTRK5XSXAsoTaalUFkTYLIkSoJtiQk+LlKGYGx8UqujC1VROZKY383I6E45f8sMcf8qm3uqcREl/F2asUaSvUOWuhLlSthLNQZF+O5EA66lzEhPES8Ygj9+3p83+Hl6buVJP4n86necSisjFwiY7uYpOTgYvZBRaxc9zUoMVDbHwpCgxOvzlKKvCp8jmdqkXhAbfRtDQLnw3iodoEHCM2Ib6jKtfXteJaEi9I8H3UFoVGYE7fW3fG0H4iCQ7HFvRr/CBBGqXvxPl4LN1Y9ffjHFPVwD8PL68hiVa9dAAAAAElFTkSuQmCC&logoColor=white)](https://saathvikns.vercel.app)&nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAABRklEQVR4nO2ZXU4CMRCA+y5cAfUG8KJGfIP1gGpEr4IeZlEvIDEhJJt8ZpKaYLMuS4HuNM6X7FMnnfm27f60zhmGYagGOAOegXeg4vhUPteT5N63+FtgSXcsgSK2+POOi//hEziNEZBpo4VZjIDMQy0sYgRSLNi2VDECqnAHFiiBCXACTGWIcxOYBLFFbgK9ILafm8A09xEofdE9/7bObg0kx5nAb66D2PGWthVwB1z4R69cl8A9sCa1QFP8H22jhjxD4EO1QItco20joVpAAB7UCsj3PPAKfAEvwKAm5kqzgBS/ybwmpq9ZIJzf60PkTCmwUx91NFdrAs4EBBPYxAQ0CwDjIPamZVvbPo4ukBz3Hze23tBDGSMg+/NaeIw92NCyvT7YWcBLFL6DLosvoooPfkZmfu8n1RHTQqZN9J03DMNwqfgG7RVQHu5PKHYAAAAASUVORK5CYII=&logoColor=white)](https://www.linkedin.com/in/saathvikn-sharma)&nbsp;&nbsp;
+[![Mail](https://img.shields.io/badge/Mail-dcdbd7?style=for-the-badge&logo=Gmail)](https://mail.google.com/mail/?view=cm&to=saanasha02@gmail.com)&nbsp;&nbsp;
 
 ---
 
